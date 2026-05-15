@@ -38,12 +38,17 @@ Steps for coding:
 3. Now push the project to github with below process - 
 	- Create a github account and go to your account
 	- Create a new repository (Angular_20_Turorials)
+	- Go to terminal and give git bash, it shows as master branch
 	- git Init
 	- git add README.md
 	- git commit -m "Message while you commit files"
 	- git branch -M master
 	- git remote add origin https://github.com/sirisha/Angular_20_Tutorials.git
-	- git push -u origin main
+	- git push -u origin master
+
+	- Next again if you want to work with above url i.e. https://github.com/sirisha/Angular_20_Tutorials.git
+		- give - git clone and paste the url in vs code - https://github.com/sirisha/Angular_20_Tutorials.git , automatically the project will be cloned and shown in vs code and you can start working
+	
 	
 
 
