@@ -1,0 +1,49 @@
+ *********** Angular 20 Tutorial (Full Course)***************
+
+Topics to cover:
+	1. Set up and Installation (Node JS, VS Code, Angular CLI)
+		
+		https://node.js.org/en
+		https://code.visualstudio.com
+		npm install -g @angular/cli 
+
+		CLI => ng new <project_name>
+	Component => Page
+	2. Angular Project File Structure
+	3. Component + Life Cycle Events
+	4. Variable and Data Binding
+	5. Signal
+	6. Control Flow Statement (@if, @for)
+	7. Attribute Directive (ngClass, ngStyle)
+	8. Routing
+	9. Template Form
+	10. Reactive Form
+	11. API Call Integration (GET, POST, PUT, DELETE)
+	12. Services
+	13. Resource API
+	14. Pipe
+	15. Login Page + Guard
+	16. Interceptor
+	17. Input Output 
+
+
+****************************************************************************************************
+Steps for coding:
+-----------------
+1. Project specific angular/cli version - 
+	- npm install @angular/cli@20.3.10  --- (E:\Sirisha\Angular-lessons-practice\Learning-Partner>npm i @angular/cli@20.3.10)
+2. Install node specific version compatible with angular version in vs code - 
+	- nvm install 22.14.0 (installs a specific version)
+	- This will be added to nvm list (nvm ls)
+3. Now push the project to github with below process - 
+	- Create a github account and go to your account
+	- Create a new repository (Angular_20_Turorials)
+	- git Init
+	- git add README.md
+	- git commit -m "Message while you commit files"
+	- git branch -M master
+	- git remote add origin https://github.com/sirisha/Angular_20_Tutorials.git
+	- git push -u origin main
+	
+
+
